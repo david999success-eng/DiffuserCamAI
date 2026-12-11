@@ -165,14 +165,6 @@ If PyTorch is not installed correctly, install the appropriate version for your 
 
 https://pytorch.org/get-started/locally/
 
-### Step 4. Check hardware availability
-
-```bash
-python check_gpu.py
-```
-
-This script checks the installed PyTorch version and whether CUDA is available.
-
 ## 8. Running the Project
 
 Run the following commands from the project root directory.
@@ -180,7 +172,7 @@ Run the following commands from the project root directory.
 ### A. Camera test
 
 ```bash
-python hardware/camera.py
+python /camera.py
 ```
 
 Check whether the webcam is detected and the image is displayed correctly.
